@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu Portfólio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="#" onclick="mostrarSecao('sobre')">Sobre mim</a></li>
+        <li><a href="#" onclick="mostrarSecao('formacao')">Formação</a></li>
+        <li><a href="#" onclick="mostrarSecao('portfolio')">Portfólio</a></li>
+        <li><a href="#" onclick="mostrarSecao('contato')">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="sobre" class="secao ativa">
+      <h1>Sobre mim</h1>
+      <p>Oi! Sou Matheus Jorge de Sousa e meus passa tempo são jogar e assistir animes.</p>
+    </section>
+
+    <section id="formacao" class="secao">
+      <h1>Formação</h1>
+      <p>Estou cursando Engenharia de Software.</p>
+    </section>
+
+    <section id="portfolio" class="secao">
+      <h1>Portfólio</h1>
+      <p>Ainda nao fiz nenhum projeto</p>
+      
+    </section>
+
+    <section id="contato" class="secao">
+      <h1>Contato</h1>
+      <form id="contactForm">
+    <label for="name">Nome:</label>
+    <input type="text" id="name" name="name" required>
+    <span id="nameError" class="error"></span>
+
+    <label for="email">E-mail:</label>
+    <input type="email" id="email" name="email" required>
+    <span id="emailError" class="error"></span>
+
+    <label for="message">Mensagem:</label>
+    <textarea id="message" name="message" rows="5" required></textarea>
+    <span id="messageError" class="error"></span>
+
+    <button type="submit">Enviar</button>
+  </form>
+
+  <div id="result" class="success"></div>
+
+    </section>
+  </main>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
